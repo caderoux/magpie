@@ -64,6 +64,9 @@ nose.
 The numbers at the top of `magpie.scad` set the magnet size, travel and length. `magpie-bins.scad` builds the bins on
 `gridfinity-refined-foot.stl`.
 
+The 3MF files in `prints/` are Bambu Studio projects with their print settings. After changing a `.scad` file, run
+`python tools/update_3mf.py` to put the new geometry into them; the settings and plate layout are kept.
+
 ## Licences
 
 Source: MIT. Pen and ring models: CC BY 4.0. Bins: CC BY-SA 4.0, with credit to Kytor and grizzie17 for the Gridfinity

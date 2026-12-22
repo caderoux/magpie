@@ -172,6 +172,9 @@ else if (part == "head") head_printed();
 else if (part == "stem") stem_printed();
 else if (part == "button") button_printed();
 else if (part == "rings") rings_printed();
+else if (part == "ring18") ring(18, 18, n = 1);                       // one ring each, for tools/update_3mf.py
+else if (part == "ring22") ring(22, 22, n = 2);
+else if (part == "ring20") ring(20, body_d + 3.4, disc = 4, n = 3);
 else if (part == "rest_hit") rest_hit();
 else if (part == "eng_hit") eng_hit();
 else if (part == "pin_hit") pin_hit();
