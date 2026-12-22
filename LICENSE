@@ -1,0 +1,43 @@
+Magpie is licensed in three parts.
+
+Code -- the sources (*.scad) -- under the MIT License below.
+
+Gridfinity bins -- prints/magpie-bin-*.3mf -- under the Creative Commons Attribution-ShareAlike 4.0
+International licence (CC BY-SA 4.0), in LICENSE-bins.txt. Copyright (c) 2026 Cade Roux. They are
+adapted from, and contain part of:
+
+  "Gridfinity Refined Base STP/STEP Files" by Kytor, CC BY-SA 4.0
+  https://www.printables.com/model/971527-gridfinity-refined-base-stpstep-files
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+  Changes: the foot was cut from Kytor's 1 x 1 block, repeated under each cell and joined to new
+  bin bodies. Kytor's model is a remake of "Gridfinity Refined" by grizzie17,
+  https://www.printables.com/model/413761-gridfinity-refined
+  Neither designer endorses these bins.
+
+All other models and images -- the pen, the rings and any pictures -- under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0), in LICENSE-models.txt.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Cade Roux
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
