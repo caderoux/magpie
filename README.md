@@ -61,8 +61,8 @@ nose.
 
 ## Changing it
 
-The numbers at the top of `magpie.scad` set the magnet size, travel and length. To render the bins you also need one
-file from another repository: see the top of `magpie-bins.scad`.
+The numbers at the top of `magpie.scad` set the magnet size, travel and length. `magpie-bins.scad` builds the bins on
+`gridfinity-refined-foot.stl`.
 
 ## Licences
 

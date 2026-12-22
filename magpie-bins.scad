@@ -5,17 +5,15 @@
 // bin: upright, lying, and the checks fit_upright and fit_lying (the pen in its bin; must render EMPTY;
 //      -D shift=1.5 must make them render something).
 //
-// TO RENDER THESE you need pen-holder-1x2.stl beside this file, from
-// https://github.com/caderoux/StickyNoteStencils/blob/main/bins/pen-holder-1x2.stl (CC BY-SA 4.0). One of its feet is
-// used here. It carries the foot of Kytor's "Gridfinity Refined Base STP/STEP Files" (CC BY-SA 4.0,
-// https://www.printables.com/model/971527), a remake of grizzie17's Gridfinity Refined
-// (https://www.printables.com/model/413761). The bins made here are CC BY-SA 4.0 too.
+// THE FOOT, gridfinity-refined-foot.stl, is one 41.5 mm foot cut from Kytor's "Gridfinity Refined Base STP/STEP Files"
+// (CC BY-SA 4.0, https://www.printables.com/model/971527), a remake of grizzie17's Gridfinity Refined
+// (https://www.printables.com/model/413761). That file and the bins made here are CC BY-SA 4.0.
 include <magpie.scad>
 part = "none";                                   // none of the pen file's own layouts
 
 bin = "upright";
 shift = 0;                                       // moves the pen off its place, to prove the checks
-REFINED = "pen-holder-1x2.stl";
+FOOT_STL = "gridfinity-refined-foot.stl";
 
 GF = 42;  GAP = 0.5;  U = 7;  CORNER = 3.75;  FOOT_H = 4.75;
 LIP_TOP = 3.55;
@@ -23,11 +21,7 @@ floor_z = 7;
 
 module rrect(w, l, r) offset(r = r) square([w - 2 * r, l - 2 * r], center = true);
 module slab(w, l, r, z, h = 0.01) translate([0, 0, z]) linear_extrude(h) rrect(w, l, r);
-module foot() intersection() {                   // the pen holder's cell at y = -21, moved to the origin
-    translate([0, GF / 2, 0]) import(REFINED, convexity = 8);
-    // rounded: above FOOT_H the source is its body, square where its two cells meet
-    linear_extrude(FOOT_H + 0.01) rrect(GF - GAP, GF - GAP, CORNER);
-}
+module foot() import(FOOT_STL, convexity = 8);    // centred, its bottom at 0, 0.01 into the body above it
 // A solid bin n cells long (along y), units tall, with its stacking lip.
 module blank(n, units) {
     w = GF - GAP;  l = n * GF - GAP;  top = units * U;

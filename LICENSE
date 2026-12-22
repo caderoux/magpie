@@ -2,9 +2,9 @@ Magpie is licensed in three parts.
 
 Code -- the sources (*.scad) -- under the MIT License below.
 
-Gridfinity bins -- prints/magpie-bin-*.3mf -- under the Creative Commons Attribution-ShareAlike 4.0
-International licence (CC BY-SA 4.0), in LICENSE-bins.txt. Copyright (c) 2026 Cade Roux. They are
-adapted from, and contain part of:
+Gridfinity bins and foot -- prints/magpie-bin-*.3mf and gridfinity-refined-foot.stl -- under the
+Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0), in LICENSE-bins.txt.
+The bins are Copyright (c) 2026 Cade Roux. Both are adapted from, and contain part of:
 
   "Gridfinity Refined Base STP/STEP Files" by Kytor, CC BY-SA 4.0
   https://www.printables.com/model/971527-gridfinity-refined-base-stpstep-files
