@@ -5,8 +5,8 @@ A printed pen that picks small steel parts out of awkward places and drops them 
 Press the button and a magnet stack slides to the thin, closed nose and picks up. Let go and a spring pulls the magnets
 16 mm back. The parts have nothing to follow, so they drop.
 
-> **Status:** earlier versions have been printed and used. This revision (pinned rear cap, rounded button, wider bore,
-> and both bins) has **not been test printed yet**.
+Also on [Printables](https://www.printables.com/model/1972357-magpie-magnetic-pick-up-pen-for-small-steel-parts) and
+[MakerWorld](https://makerworld.com/en/models/3890960-magpie-magnetic-pick-up-pen-for-small-steel-parts).
 
 ## Safety
 
