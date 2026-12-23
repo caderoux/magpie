@@ -31,7 +31,7 @@ check that the rear cap is pinned.
 | `prints/magpie-bin-lying.3mf` | Gridfinity 1 x 4, 3 units: the pen lies flat, with room for two spare rings |
 | `magpie.scad`, `magpie-bins.scad` | OpenSCAD source |
 
-Print at 0.2 mm layers, without supports, in the orientation given.
+Print at 0.16 mm layers (as set in the 3MF files), without supports, in the orientation given.
 
 ## Assembly
 
